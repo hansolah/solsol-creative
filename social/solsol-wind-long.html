@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap">
+<style>
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#1C36D0}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden}
+h1{position:absolute;left:0;right:0;top:520px;margin:0;text-align:center;font-family:'Archivo Black',sans-serif;font-weight:400;font-size:300px;line-height:1;letter-spacing:-.04em;color:#FFF8EA}
+h1 span{display:inline-block;transform-origin:50% 90%;animation:sway 4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:translateY(0) rotate(0)}20%{transform:translateY(-14px) rotate(-3deg)}40%{transform:translateY(0) rotate(1deg)}}
+.w{position:absolute;overflow:visible}
+.w path{fill:none;stroke:#FFF8EA;stroke-linecap:round;stroke-dasharray:34 140;stroke-dashoffset:34;animation:gust 4s cubic-bezier(.45,0,.35,1) infinite}
+@keyframes gust{0%{stroke-dashoffset:34}75%,100%{stroke-dashoffset:-106}}
+.w.slow path{animation-name:gustslow;animation-duration:16s}
+@keyframes gustslow{0%{stroke-dashoffset:34}19%,100%{stroke-dashoffset:-106}}
+.lf{position:absolute;left:0;animation:drift 8s linear infinite}
+.lf svg{display:block;width:44px;animation:flutter 2s ease-in-out infinite}
+@keyframes drift{from{transform:translateX(-80px)}to{transform:translateX(1160px)}}
+@keyframes flutter{0%,100%{translate:0 0;rotate:-20deg}25%{translate:0 -30px;rotate:40deg}50%{translate:0 8px;rotate:170deg}75%{translate:0 -14px;rotate:260deg}}
+</style></head><body><div class="c">
+<svg class="w" viewBox="0 0 400 120" style="left:60px;top:300px;width:600px"><path pathLength="100" d="M0 70 C60 70 110 50 170 55 S270 80 320 60 C360 44 352 12 326 16 C304 20 306 46 328 44" style="stroke-width:3.2;animation-delay:0s"></path><path pathLength="100" d="M20 92 C80 92 130 77 190 80 S280 97 330 87" style="stroke-width:2;animation-delay:.35s"></path></svg>
+<svg class="w" viewBox="0 0 400 120" style="left:520px;top:380px;width:620px"><path pathLength="100" d="M0 60 C80 40 140 80 220 60 S340 40 400 55" style="stroke-width:2.4;animation-duration:8s;animation-delay:-3s"></path></svg>
+<svg class="w" viewBox="0 0 400 120" style="left:380px;top:860px;width:640px"><path pathLength="100" d="M0 70 C60 70 110 50 170 55 S270 80 320 60 C360 44 352 12 326 16 C304 20 306 46 328 44" style="stroke-width:3.2;animation-delay:-2s"></path><path pathLength="100" d="M20 92 C80 92 130 77 190 80 S280 97 330 87" style="stroke-width:2;animation-delay:-1.65s"></path></svg>
+<svg class="w" viewBox="0 0 400 120" style="left:-40px;top:960px;width:520px"><path pathLength="100" d="M0 60 C80 40 140 80 220 60 S340 40 400 55" style="stroke-width:2.4;animation-duration:8s;animation-delay:-7s"></path></svg>
+<svg class="w slow" viewBox="0 0 400 120" style="left:300px;top:130px;width:560px"><path pathLength="100" d="M0 70 C60 70 110 50 170 55 S270 80 320 60 C360 44 352 12 326 16 C304 20 306 46 328 44" style="stroke-width:3;animation-delay:-1s"></path><path pathLength="100" d="M20 92 C80 92 130 77 190 80 S280 97 330 87" style="stroke-width:1.9;animation-delay:-0.65s"></path></svg>
+<svg class="w slow" viewBox="0 0 400 120" style="left:40px;top:1120px;width:600px"><path pathLength="100" d="M0 60 C80 40 140 80 220 60 S340 40 400 55" style="stroke-width:2.4;animation-delay:-6s"></path></svg>
+<svg class="w slow" viewBox="0 0 400 120" style="left:560px;top:1060px;width:480px"><path pathLength="100" d="M0 70 C60 70 110 50 170 55 S270 80 320 60 C360 44 352 12 326 16 C304 20 306 46 328 44" style="stroke-width:3;animation-delay:-11s"></path><path pathLength="100" d="M20 92 C80 92 130 77 190 80 S280 97 330 87" style="stroke-width:1.9;animation-delay:-10.65s"></path></svg>
+<svg class="w slow" viewBox="0 0 400 120" style="left:-60px;top:200px;width:520px"><path pathLength="100" d="M0 60 C80 40 140 80 220 60 S340 40 400 55" style="stroke-width:2.4;animation-delay:-14s"></path></svg>
+<div class="lf" style="top:1150px;animation-duration:16s;animation-delay:-9s"><svg viewBox="0 0 40 20" style="width:52px;animation-duration:4s"><path d="M2 10 C10 0 30 0 38 10 C30 20 10 20 2 10 Z" fill="#FF5A1F"></path></svg></div>
+<div class="lf" style="top:240px;animation-duration:32s;animation-delay:-20s"><svg viewBox="0 0 40 20" style="width:30px;animation-duration:4s;animation-delay:-1.3s"><path d="M2 10 C10 0 30 0 38 10 C30 20 10 20 2 10 Z" fill="#FF5A1F"></path></svg></div>
+<h1><span style="animation-delay:-3.6s">s</span><span style="animation-delay:-3.45s">o</span><span style="animation-delay:-3.3s">l</span><span style="animation-delay:-3.15s">s</span><span style="animation-delay:-3s">o</span><span style="animation-delay:-2.85s">l</span></h1>
+<div class="lf" style="top:440px;animation-delay:-1s"><svg viewBox="0 0 40 20"><path d="M2 10 C10 0 30 0 38 10 C30 20 10 20 2 10 Z" fill="#FF5A1F"></path></svg></div>
+<div class="lf" style="top:900px;animation-delay:-5s"><svg viewBox="0 0 40 20" style="width:34px;animation-delay:-1s"><path d="M2 10 C10 0 30 0 38 10 C30 20 10 20 2 10 Z" fill="#FF5A1F"></path></svg></div>
+</div></body></html>
